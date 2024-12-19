@@ -1,17 +1,19 @@
 Welcome to the Acm wiki!
+It is the abbreviation of Arbitrarily Complicated Mess.
+
 
 these are the functions
 
 * **&**- this function checks the number written after it if it is the same the value in the last changed number.
 * if it is the same it executes the next line else it skips the next line.
-* for eg:-&59
+for eg:- `&59`
 
 * **out**:- outputs the assci value of the top number in the stack
 
 * **.**:- prints the top most stack value as an int
 
 * **set**:- adds the given to the stack
-* for eg:- set 49
+for eg:- set 49
 
 * **inc** :- takes in input as a character
 
@@ -24,7 +26,7 @@ these are the functions
 * **mul** :- multiplies and removes the 2 top most numbers in the stack
 
 * **rem** :- removes the value given after it 
-* for rg:- rem 42
+for eg:- rem 42
 
 * **div** :- divides and removes the 2 top most numbers in the stack
 
